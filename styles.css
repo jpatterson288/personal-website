@@ -449,6 +449,112 @@ video{
     color: #3b0172 !important;
 }
 
+/* Conference Section *//* Conference Section *//* Conference Section */
+
+.main#conferences{
+    min-height: 600px;
+    max-width: 100%;
+    width: auto;
+}
+
+.main#conferences h4{
+    margin-left: 60px;
+    color: #3b0172;
+}
+
+.main#conferences h5{
+    margin-left: 60px;
+    font-size: 1rem;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.GEF-IP{
+    color:#393939;
+}
+
+.GEF-IP:hover{
+    color: #3b0172;
+}
+
+.CIL-article{
+    color:#393939;
+}
+
+.CIL-article:hover{
+    color: #3b0172;
+}
+
+.supply-chain-content{
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+}
+
+.supply-chain-pics{
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.CIL__img{
+    height: 350px;
+    width: 300px;
+    position: relative;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.GFC-content{
+    display: flex;
+    flex-direction: row;
+    align-items: top;
+}
+
+.GFC-pics{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    padding-left: 60px;
+    padding-right: 10px;
+    padding-top: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.portrait-pics{
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.CWYP__img,
+.passports__img{
+    height: 400px;
+    width: 300px;
+    position: relative;
+    object-fit: cover;
+}
+
+.panel__img{
+    height: 350px;
+    position: relative;
+    object-fit: cover;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.panel__caption {
+    white-space: nowrap;
+    width: max-content;
+    font-size: small;
+}
+
 /* Project sections *//* Project sections *//* Project sections *//* Project sections */
 
 .capstone-content{
@@ -1037,7 +1143,79 @@ video{
     color: #3b0172;
     }   
 
+    .main#work-exp h3{
+        margin-left: 60px;
+        margin-right: 60px;
+        padding: 10px;
+    }
+
     .sub-positions h5{
+        margin-left: 60px;
+        margin-right: 60px;
+        padding: 10px;
+    }
+
+    .main#conferences h3,h4{
+        margin-left: 60px;
+        margin-right: 60px;
+        padding: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .supply-chain-content {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .supply-chain-pics {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .CIL__img {
+        width: 250px;
+        padding: 0;
+    }
+
+    .GFC-content {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        justify-self: center;
+    }
+
+    .portrait-pics{
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        padding-right: 60px;
+    }
+    
+    .CWYP__img, .passports__img{
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        align-self: center;
+        align-content: center;
+    }
+
+    .panel__img {
+        width: 250px;
+        padding:0;
+        padding-right: 60px;
+    }
+
+    .panel__caption {
+        white-space: inherit;
+        width: 250px;
+        justify-content: center;
+    }
+
+    .main#projects h3{
         margin-left: 60px;
         margin-right: 60px;
         padding: 10px;
@@ -1105,11 +1283,17 @@ video{
     display: block;
     }
 
+    .main#workaway h3{
+        margin-left: 60px;
+        margin-right: 60px;
+        padding: 10px;
+    }
+
     .housesitting-content,
     .wwoof-content{
         flex-direction: column;
         align-items: center;
-        align-items: center;
+    
     }
 
     .housesitting-locs,
@@ -1118,7 +1302,7 @@ video{
     .elbolson-title-pics{
         flex-direction: column;
         align-items: center;
-        align-items: center;
+        
     }
 
     .lacumbre,
@@ -1321,6 +1505,58 @@ video{
         align-items: center;
     }
 
+    .main#conferences h3,h4{
+        margin-left: 60px;
+        margin-right: 60px;
+        padding: 10px;
+    }
+
+    .supply-chain-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .supply-chain-pics {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .GFC-content {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        justify-self: center;
+    }
+
+    .portrait-pics{
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        padding-right: 60px;
+    }
+    
+    .CWYP__img, .passports__img{
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        align-self: center;
+        align-content: center;
+    }
+
+    .panel__img {
+        width: 600px;
+        padding:0;
+        padding-right: 60px;
+    }
+
+    .panel__caption {
+        white-space: inherit;
+        width: 250px;
+        justify-content: center;
+    }
+
     .capstone-content {
         display: flex;
         flex-wrap: wrap;
@@ -1457,6 +1693,54 @@ video{
 }
 
 @media screen and (min-width: 768px) and (max-width: 1400px) {
+
+
+    .supply-chain-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .supply-chain-pics {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .GFC-content {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        justify-self: center;
+    }
+
+    .portrait-pics{
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        padding-right: 60px;
+    }
+    
+    .CWYP__img, .passports__img{
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        align-self: center;
+        align-content: center;
+    }
+
+    .panel__img {
+        width: 300px;
+        padding:0;
+        padding-right: 60px;
+    }
+
+    .panel__caption {
+        white-space: inherit;
+        width: 250px;
+        justify-content: center;
+    }
+
     .capstone-content {
         display: flex;
         flex-wrap: wrap;
